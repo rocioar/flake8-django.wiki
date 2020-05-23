@@ -1,1 +1,4 @@
-Welcome to the flake8-django wiki!
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
