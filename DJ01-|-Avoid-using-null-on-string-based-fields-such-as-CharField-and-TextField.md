@@ -1,4 +1,4 @@
-It is considered a bad practice to allow for null values on a string-based field. By allowing null values on a string-based field there would be two values that would indicate nothingness: `NULL` or an empty string. To avoid this issue, the Django convention is to use an empty string.
+It is considered a bad practice to allow `NULL` values in a string-based field. By allowing null values on a string-based field there would be two values that would indicate nothingness: `NULL` or an empty string. To avoid this issue, the Django convention is to use an empty string.
 
 String-based fields include:
 
