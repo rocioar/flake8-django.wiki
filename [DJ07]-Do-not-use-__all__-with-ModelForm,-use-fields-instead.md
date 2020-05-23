@@ -10,7 +10,7 @@ Use the `fields` attribute instead to specify the exact fields that you want to 
 class PostForm(ModelForm):
     class Meta:
         model = Post
-        exclude = ['author']
+        fields = '__all__'
 ```
 
 ## Do
@@ -21,7 +21,7 @@ from django.forms import ModelForm
 class PostForm(ModelForm):
     class Meta:
         model = Post
-        fields = ['title', 'content', '']
+        fields = ['title', 'content']
 ```
 
 ## Reference
