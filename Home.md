@@ -1,1 +1,1 @@
-[DJ01](https://github.com/rocioar/flake8-django/wiki/DJ01)
+[DJ01](https://github.com/rocioar/flake8-django/wiki/DJ01) - Avoid using null on string-based fields such as CharField and TextField.
