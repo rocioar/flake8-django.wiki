@@ -6,7 +6,7 @@ Use the `fields` attribute instead to specify the exact fields that you want to 
 
 ## Don't
 
-```
+```python
 class PostForm(ModelForm):
     class Meta:
         model = Post
@@ -15,7 +15,7 @@ class PostForm(ModelForm):
 
 ## Do
 
-```
+```python
 from django.forms import ModelForm
 
 class PostForm(ModelForm):
