@@ -1,1 +1,1 @@
-Welcome to the flake8-django wiki!
+[DJ01](https://github.com/rocioar/flake8-django/wiki/Home/DJ01)
