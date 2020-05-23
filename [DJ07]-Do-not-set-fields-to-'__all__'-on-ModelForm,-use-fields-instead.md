@@ -1,8 +1,8 @@
-When using a `ModelForm` it is possible to specify the fields that you want to exclude from the form by using the `exclude` attribute within the form's inner `Meta`.
+When using a `ModelForm` it is possible to set the field's value to the special value `'__all__'` to indicate that all the Model fields should be included on the form.
 
-Even though it is practical to use the `exclude` attribute, it is not recommended due to security concerns. Mostly because, any new field that is added to the model will be automatically exposed for modification.
+Even though it is practical, it is not recommended due to security concerns. Any new field that is added to the model will be automatically be exposed for modification.
 
-Use the `fields` attribute instead to specify the exact fields that you want to expose.
+Instead you should explicitly specify each of the fields that you want to be included on the `ModelForm`.
 
 ## Don't
 
