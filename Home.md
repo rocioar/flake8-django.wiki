@@ -1,1 +1,1 @@
-[DJ01](https://github.com/rocioar/flake8-django/wiki/Home/DJ01)
+[DJ01](https://github.com/rocioar/flake8-django/wiki/DJ01)
