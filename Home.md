@@ -8,4 +8,4 @@
 * [DJ09 - Model does not define inner `Meta` class](https://github.com/rocioar/flake8-django/wiki/DJ09)
 * [DJ10	- Model's inner `Meta` class does not define `verbose_name` attribute](https://github.com/rocioar/flake8-django/wiki/DJ10)
 * [DJ11	- Model's inner `Meta` class does not define `verbose_name_plural` attribute](https://github.com/rocioar/flake8-django/wiki/DJ11)
-* [DJ12 - Order of Model inner classes and standard methods does not follow Django style guide](https://github.com/rocioar/flake8-django/wiki/DJ12)
+* [DJ12 - Order of Model's inner classes, methods, and fields does not follow the Django Style Guide](https://github.com/rocioar/flake8-django/wiki/DJ12)
