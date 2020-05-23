@@ -3,15 +3,21 @@ It is recommended to define an `__str__` method within a Model. The `__str__` me
 ## Don't
 
 ```python
-class Post:
-    title = models.CharField()
+from django.db import models
+
+
+class Post(models.Model):
+    title = models.CharField(max_length=150)
 ```
 
 ## Do
 
 ```python
-class Post:
-    title = models.CharField()
+from django.db import models
+
+
+class Post(models.Model):
+    title = models.CharField(max_length=150)
 
     def __str__(self):
         return f'{self.title}'
