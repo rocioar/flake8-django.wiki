@@ -11,15 +11,21 @@ String-based fields include:
 ## Don't
 
 ```python
-class Model:
-    name = models.CharField(null=True, blank=True)
+from django.db import models
+
+
+class Post(models.Model):
+    title = models.CharField(max_length=150, null=True, blank=True)
 ```
 
 ## Do
 
 ```python
-class Model:
-    name = models.CharField(blank=True)
+from django.db import models
+
+
+class Post(models.Model):
+    title = models.CharField(max_length=150, blank=True)
 ```
 
 ## References
