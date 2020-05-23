@@ -1,3 +1,5 @@
+It is recommended to define an `__str__` method within a Model. The `__str__` method is used whenever `str(model_object)` is called. Django uses the `str()` method as the display value on the Django Admin, otherwise the Admin will only show: `[object Object]` as the display value.
+
 ## Don't
 
 ```python
