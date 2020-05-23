@@ -1,1 +1,1 @@
-[DJ01](https://github.com/rocioar/flake8-django/wiki/DJ01---Avoid-using-null-on-string-based-fields-such-as-CharField-and-TextField) - Avoid using null on string-based fields such as CharField and TextField.
+[DJ01 - Avoid using null on string-based fields such as CharField and TextField](https://github.com/rocioar/flake8-django/wiki/DJ01---Avoid-using-null-on-string-based-fields-such-as-CharField-and-TextField)
