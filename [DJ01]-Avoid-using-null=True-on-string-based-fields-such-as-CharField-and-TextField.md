@@ -1,5 +1,7 @@
 It is considered a bad practice to allow `NULL` values in a string-based field. By allowing null values on a string-based field there would be two values that would indicate no data: `NULL` or empty string. To avoid redundancy, the Django convention is to use an empty string.
 
+There is an exception for this rule when `unique=True` and `blank=True` since an empty string value would not be unique.
+
 String-based fields include:
 
 * CharField
