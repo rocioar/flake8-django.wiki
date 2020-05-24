@@ -1,6 +1,6 @@
 ## List of Rules
 
-* [DJ01 - Avoid using null on string-based fields such as CharField and TextField](https://github.com/rocioar/flake8-django/wiki/%5BDJ01%5D-Avoid-using-null-on-string-based-fields-such-as-CharField-and-TextField)
+* [DJ01 - Avoid using null=True on string-based fields such as CharField and TextField](https://github.com/rocioar/flake8-django/wiki/%5BDJ01%5D-Avoid-using-null=True-on-string-based-fields-such-as-CharField-and-TextField)
 * [DJ03 - Avoid passing locals() as context to a render function](https://github.com/rocioar/flake8-django/wiki/%5BDJ03%5D-Avoid-passing-locals()-as-context-to-a-render-function)
 * [DJ06 - Do not use `exclude` with `ModelForm`, use `fields` instead](https://github.com/rocioar/flake8-django/wiki/%5BDJ06%5D-Do-not-use-exclude-with-ModelForm,-use-fields-instead)
 * [DJ07	- Do not use `__all__` with `ModelForm`, use `fields` instead](https://github.com/rocioar/flake8-django/wiki/%5BDJ07%5D-Do-not-set-fields-to-'__all__'-on-ModelForm,-use-fields-instead)
