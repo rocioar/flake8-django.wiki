@@ -2,10 +2,10 @@ The Django Style Guide specifies that the order of Model inner classes, attribut
 
 1. All database fields
 2. Custom manager attributes
-3. class Meta
-4. def __str__()
-5. def save()
-6. def get_absolute_url()
+3. `class Meta`
+4. `def __str__()`
+5. `def save()`
+6. `def get_absolute_url()`
 7. Any custom methods
 
 ## Don't
