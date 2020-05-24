@@ -29,8 +29,6 @@ class Post(models.Model):
 
 ## Do
 
-## Don't
-
 ```python
 from django.db import models
 
