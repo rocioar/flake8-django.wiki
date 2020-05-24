@@ -7,6 +7,10 @@ String-based fields include:
 * EmailField
 * URLField
 * SlugField
+* ImageField
+* FileField
+* FilePathField
+* URLField
 
 ## Don't
 
