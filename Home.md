@@ -9,5 +9,5 @@
 
 ## Optional Rules - Disabled by Default
 
-* [DJ10 - Model should define verbose_name on its `Meta` inner class]()
-* [DJ11 - Model should define `verbose_name_plural` on its `Meta` inner class]()
+* [DJ10 - Model should define verbose_name on its `Meta` inner class](https://github.com/rocioar/flake8-django/wiki/DJ10)
+* [DJ11 - Model should define `verbose_name_plural` on its `Meta` inner class](https://github.com/rocioar/flake8-django/wiki/DJ11)
