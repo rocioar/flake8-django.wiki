@@ -2,7 +2,7 @@ When using a `ModelForm` it is possible to set the field's value to the special 
 
 Even though it is practical, it is not recommended due to security concerns. Any new field that is added to the model will be automatically exposed for modification.
 
-Instead you should explicitly specify each of the fields that you want to be included on the `ModelForm`.
+Instead, you should explicitly specify each of the fields that you want to be included on the `ModelForm`.
 
 ## Don't
 
